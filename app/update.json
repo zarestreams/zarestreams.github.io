@@ -1,9 +1,9 @@
 {
-    "versionCode": 12,
-    "versionName": "0.3.0",
-    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.3.0.apk",
-    "sha256": "3c77307b653dc19660685ab257e09225e197c8b2a94f4924b2c618c1a30fd636",
-    "size": 4296943,
-    "releaseNotes": "\u2022 New themes: Blacked out and Batman (for Adam). Pick one in Settings under Theme.\n\u2022 Settings app has some other new settings and cleaner design.\n\u2022 Friendlier error messages.\n\u2022 Lots of smaller improvements and fixes across the app.",
-    "published": "2026-10-21"
+    "versionCode": 13,
+    "versionName": "0.3.1",
+    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.3.1.apk",
+    "sha256": "8d66a99695b8ec119ab210f1727e8566b1cb21005ba981c46abc8f1c8ab5906f",
+    "size": 4949955,
+    "releaseNotes": "\u2022 Choose the audio track for movies and TV shows: a new Audio button in the player when there's more than one. Your language is remembered for everything else.\n\u2022 New \"Are you still watching?\" check when TV shows have been playing for a while.\n\u2022 TV guide: it's now clearer when you're looking at tomorrow's schedule.\n\u2022 Lots of smaller improvements and fixes across the app.",
+    "published": "2026-10-31"
 }
