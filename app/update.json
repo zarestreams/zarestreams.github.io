@@ -1,9 +1,9 @@
 {
-    "versionCode": 14,
-    "versionName": "0.4.0",
-    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.4.0.apk",
-    "sha256": "b61360744f572894f9e943b2e35d9630cb83f461264784b8c29081441d14cfa8",
-    "size": 9566318,
-    "releaseNotes": "\u2022 New: Mini guide in the live TV player. Press DOWN to see what's on other channels and switch without leaving the picture.\n\u2022 New: VPN option in Settings, for when your internet provider blocks channels or films.\n\u2022 Lots of smaller improvements and fixes across the app.",
-    "published": "2026-11-03"
+    "versionCode": 15,
+    "versionName": "0.4.1",
+    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.4.1.apk",
+    "sha256": "2b7f81a58a71e22e21da4a9efd89c236b25eb2c4e317e772d8d432a827f48bd1",
+    "size": 9932984,
+    "releaseNotes": "\u2022 New: Hide channels and categories you don't watch from the TV guide. Find it in Settings.\n\u2022 New: Press LEFT or RIGHT in the live TV player to change channel.\n\u2022 Lots of smaller improvements and fixes across the app.",
+    "published": "2026-11-07"
 }
