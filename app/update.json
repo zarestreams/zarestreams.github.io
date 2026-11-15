@@ -1,9 +1,9 @@
 {
-    "versionCode": 15,
-    "versionName": "0.4.1",
-    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.4.1.apk",
-    "sha256": "2b7f81a58a71e22e21da4a9efd89c236b25eb2c4e317e772d8d432a827f48bd1",
-    "size": 9932984,
-    "releaseNotes": "\u2022 New: Hide channels and categories you don't watch from the TV guide. Find it in Settings.\n\u2022 New: Press LEFT or RIGHT in the live TV player to change channel.\n\u2022 Lots of smaller improvements and fixes across the app.",
-    "published": "2026-11-07"
+    "versionCode": 16,
+    "versionName": "0.4.2",
+    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.4.2.apk",
+    "sha256": "f3f925eacbe3ba0428fadf1452f68f230352ae56787f4b4d01285bcc386f7d18",
+    "size": 9937608,
+    "releaseNotes": "\u2022 Fixed some films and shows stuttering on certain TV boxes.\n\u2022 Fixed Requests saying some films were already on ZareStreams when only an older film of the same name was.\n\u2022 Lots of smaller improvements and fixes across the app.",
+    "published": "2026-11-15"
 }
