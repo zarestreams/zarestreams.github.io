@@ -1,19 +1,19 @@
 {
-    "versionCode": 17,
-    "versionName": "0.5.0",
-    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.5.0.apk",
-    "sha256": "9e0714dfe92b5fff7e23a59500873b0d13d3c4535b5021c78e4021f50b529bd9",
-    "size": 9969064,
-    "releaseNotes": "\u2022 New: Messages. Important news from ZareStreams now appears on the home screen, and the new bell button keeps the history.\n\u2022 New: Movies and TV shows now show their title logos, with more details on each film.\n\u2022 Smoother scrolling, especially on slower TV boxes.\n\u2022 Lots of smaller improvements and fixes across the app.",
-    "published": "2026-11-21",
+    "versionCode": 18,
+    "versionName": "0.5.1",
+    "apkUrl": "https://zarestreams.com/app/ZareStreams-0.5.1.apk",
+    "sha256": "c957e41a7a70767eb3f6db447e221f3adfc3d46044a36d1d8dbc97d3b08b41b0",
+    "size": 9974950,
+    "releaseNotes": "\u2022 New: Movies and TV shows now show their title logo in the player.\n\u2022 New: A preview picture now shows above the seek bar while you scrub through a film or episode.\n\u2022 Fixed audio being slightly out of sync on some channels, films and episodes.\n\u2022 Fixed issue where some TV show episodes wouldn't show length.\n\u2022 Lots of smaller improvements and fixes across the app.",
+    "published": "2026-12-18",
     "dexMetadata": {
         "android12": {
-            "url": "https://zarestreams.com/app/ZareStreams-0.5.0-android12.dm",
-            "sha256": "294cabe5bb298fadb4080729f36f39f57338824c40f40c425b90f3006b5aa8e3"
+            "url": "https://zarestreams.com/app/ZareStreams-0.5.1-android12.dm",
+            "sha256": "17e192371a70aa9615f91c26635ee51d2b426e7a41ef78bcbc399d8a9464552e"
         },
         "android9": {
-            "url": "https://zarestreams.com/app/ZareStreams-0.5.0-android9.dm",
-            "sha256": "012318dd5527369117448a6c9c91bff028e0ed4973873990198627490d1217b3"
+            "url": "https://zarestreams.com/app/ZareStreams-0.5.1-android9.dm",
+            "sha256": "0740059a633fe2333c2432aa90c3e15676f98176a9c59a3a193231e71c2a74f5"
         }
     }
 }
